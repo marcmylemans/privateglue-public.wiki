@@ -17,5 +17,6 @@
 - [Credentials](Credentials)
 
 **Help**
+- [What's new](Changelog)
 - [Security](Security)
 - [Troubleshooting](Troubleshooting)
