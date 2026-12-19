@@ -2,6 +2,18 @@
 
 What changed in each version of PrivateGlue, newest first. To get a newer version, see [Updating](Updating).
 
+## v0.10.2 (2026-12-19)
+
+### Security
+- **Docker image ships the latest Debian security fixes.** The image now installs Debian's
+  security updates when it is built, so a release no longer waits for the Python base image
+  to be rebuilt. The first image with this change includes the December 2026 OpenSSL and
+  glibc fixes (Debian DSA-6682-1 and DSA-6693-1).
+
+### Good to know when updating
+- Nothing to do by hand. Docker: `docker compose pull` and `docker compose up -d`. Proxmox
+  VE script: run `update` in the container. Your data, settings and backups stay as they are.
+
 ## v0.10.1 (2026-12-14)
 
 ### Added
